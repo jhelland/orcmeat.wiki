@@ -2,6 +2,7 @@ Welcome to the Orc Meat wiki!
 
 Engine specs:
 ---
+### Basic Capabilities:
 * Store all entities in a single container(EntityList)
     * Suggested: HashMap
 * Store a list of non-actables for things that are strictly graphics and have no gameplay effects
@@ -28,17 +29,11 @@ Engine specs:
 * Determine what objects should be in the distance categories
     * Suggestion: Background thread
 
-
-### Technical:
-*	Entity and component lists
- 	* This automatically requires some basic managers to handle lifespan
- 	* Also requires memory management to be efficient
 *	Some kind of rudimentary systems setup. 
 	* Needs systems manager of some kind
 *	Particle engine of some sort (probably existing library)
-*	Background asynchronous thread
 *	Save/load system for persistence
-*	Parallax
+* Level Generation (terrain, enemy placement, level transitions)
 
 ### More general:
 -	“Many” (<= 100) entities on screen at a time
@@ -47,5 +42,3 @@ Engine specs:
 -	Parallax (should be easy w/ SFML views)
 -	Basic camera functionality: player tracking, dynamically shift based on movement or mouse position
 -	Animations (SFML)
--	AI
--	Level generation (terrain, enemy placement, level transitions)
