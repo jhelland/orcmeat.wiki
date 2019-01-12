@@ -12,5 +12,5 @@ Images we like that reflect some aspect of the style we're going for.
 
 ![](https://cdn.gamerant.com/wp-content/uploads/Gabe-Newell-Boss-Crawl.jpg.optimal.jpg)
 
-![] (http://serenityforge.com/template/wordpress/wp-content/uploads/2016/07/coma-website-new-image.jpg)
+![](http://serenityforge.com/template/wordpress/wp-content/uploads/2016/07/coma-website-new-image.jpg)
 
