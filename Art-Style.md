@@ -16,3 +16,5 @@ Images we like that reflect some aspect of the style we're going for. Muscly and
 
 ![](https://i.ytimg.com/vi/Iyv041H9MKw/maxresdefault.jpg)
 
+![blobfish](https://images.mentalfloss.com/sites/default/files/styles/mf_image_16x9/public/blobfish_0.jpg?itok=mQZ9o70e&resize=1100x1100)
+
