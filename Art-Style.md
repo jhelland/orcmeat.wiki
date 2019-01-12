@@ -16,3 +16,5 @@ Images we like that reflect some aspect of the style we're going for. Muscly and
 
 ![blobfish](https://images.mentalfloss.com/sites/default/files/styles/mf_image_16x9/public/blobfish_0.jpg?itok=mQZ9o70e&resize=1100x1100)
 
+![goblin shark](https://ocean.si.edu/sites/default/files/styles/photo_full/public/goblin-shark-nologo.jpg?itok=hZu39Tl4)
+
