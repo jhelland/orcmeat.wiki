@@ -6,4 +6,10 @@ Images we like that reflect some aspect of the style we're going for.
 
 ![](https://cdns.kinguin.net/media/category/4/-/4-1024_433_1.jpg)
 
+![](https://i.pinimg.com/originals/f1/c7/1a/f1c71afa457dfd8bee5e6f3519ad40fa.jpg)
+
+![](https://i.pinimg.com/originals/37/ce/9e/37ce9e1ed69fdcdaf8a80fa6a13486fa.png)
+
+
+
 
