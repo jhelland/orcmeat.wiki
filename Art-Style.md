@@ -10,6 +10,9 @@ Images we like that reflect some aspect of the style we're going for.
 
 ![](https://i.pinimg.com/originals/37/ce/9e/37ce9e1ed69fdcdaf8a80fa6a13486fa.png)
 
+![](https://cdn.gamerant.com/wp-content/uploads/Gabe-Newell-Boss-Crawl.jpg.optimal.jpg)
+
+
 
 
 
