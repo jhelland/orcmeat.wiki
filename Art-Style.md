@@ -12,9 +12,7 @@ Images we like that reflect some aspect of the style we're going for. Muscly and
 
 ![](https://banner2.kisspng.com/20180803/aya/kisspng-enter-the-gungeon-boss-video-games-dungeon-crawl-c-add-me-as-a-contact-on-youtube-https-youtu-be-a-5b64e74dc589c8.3058596815333394698091.jpg)
 
-![](https://i.ytimg.com/vi/Iyv041H9MKw/maxresdefault.jpg)
+![flamberge game](https://nocoastgamingblog.files.wordpress.com/2017/02/ss_2dd1bd027d5fc8bc9d17b784fe9c668cf7bf60a5-1920x1080.jpg?w=720)
 
-![blobfish](https://images.mentalfloss.com/sites/default/files/styles/mf_image_16x9/public/blobfish_0.jpg?itok=mQZ9o70e&resize=1100x1100)
-
-![goblin shark](https://ocean.si.edu/sites/default/files/styles/photo_full/public/goblin-shark-nologo.jpg?itok=hZu39Tl4)
+![flamberge game 2](https://www.mobygames.com/images/promo/original/bbee3d18824b406999f08e897d406919.jpg)
 
