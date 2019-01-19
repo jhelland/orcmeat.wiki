@@ -3,6 +3,7 @@ Entity Classes will implement the following functions
 * Act
 * Collide
 * Draw
+
 Entity Class will have the following public variable:
 * Physics Object
 
